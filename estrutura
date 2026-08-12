@@ -1,0 +1,254 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornal Escolar - Educação Digital</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            background: #f2f4f7;
+            color: #222;
+        }
+
+        header {
+            background: #0b2d4d;
+            color: white;
+            padding: 30px 8%;
+        }
+
+        header h1 {
+            font-family: Arial, sans-serif;
+            font-size: 32px;
+        }
+
+        header p {
+            font-family: Arial, sans-serif;
+            margin-top: 8px;
+            color: #cbd9e6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .noticia {
+            background: white;
+            padding: 45px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+        }
+
+        .categoria {
+            color: #1769aa;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            font-size: 14px;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .titulo {
+            font-family: Arial, sans-serif;
+            font-size: 40px;
+            line-height: 1.15;
+            color: #111;
+            margin-bottom: 15px;
+        }
+
+        .subtitulo {
+            font-family: Arial, sans-serif;
+            font-size: 20px;
+            line-height: 1.5;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .dados {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            color: #777;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+            padding: 14px 0;
+            margin-bottom: 25px;
+        }
+
+        .imagem {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            margin-bottom: 25px;
+        }
+
+        .legenda {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            color: #777;
+            margin-top: -20px;
+            margin-bottom: 25px;
+        }
+
+        .texto {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .texto p {
+            margin-bottom: 20px;
+        }
+
+        .destaque {
+            font-family: Arial, sans-serif;
+            background: #eaf4fb;
+            border-left: 5px solid #1769aa;
+            padding: 20px;
+            margin: 25px 0;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .fonte {
+            font-family: Arial, sans-serif;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+            margin-top: 30px;
+            font-size: 13px;
+            color: #666;
+        }
+
+        .fonte a {
+            color: #1769aa;
+        }
+
+        footer {
+            background: #0b2d4d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        @media (max-width: 700px) {
+            .noticia {
+                padding: 25px;
+            }
+
+            .titulo {
+                font-size: 29px;
+            }
+
+            .subtitulo {
+                font-size: 17px;
+            }
+
+            .imagem {
+                height: 260px;
+            }
+
+            .texto {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>JORNAL ESCOLAR</h1>
+        <p>Colégio Estadual Frederico Guilherme Giese</p>
+    </header>
+
+    <main class="container">
+
+        <article class="noticia">
+
+            <span class="categoria">EDUCAÇÃO DIGITAL</span>
+
+            <h2 class="titulo">
+                Pesquisa revela que escolas brasileiras ampliam debates sobre uso das telas
+            </h2>
+
+            <p class="subtitulo">
+                Levantamento mostra que instituições de ensino discutem cada vez mais os efeitos da tecnologia na vida dos estudantes.
+            </p>
+
+            <div class="dados">
+                Por <strong>Emily Maysa dos Santos</strong> |
+                12/08/2026 |
+                Colégio Estadual Frederico Guilherme Giese
+            </div>
+
+            <img
+                class="imagem"
+                src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80"
+                alt="Estudantes utilizando computadores durante uma atividade escolar"
+            >
+
+            <p class="legenda">
+                Estudantes utilizam recursos tecnológicos durante atividades educacionais.
+            </p>
+
+            <div class="texto">
+
+                <p>
+                    O uso de telas e tecnologias digitais nas escolas brasileiras passou a receber ainda mais atenção de educadores, estudantes e famílias. Os dados da Pesquisa TIC Educação 2025, divulgada pelo Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), mostram que o debate sobre os impactos da tecnologia está presente em grande parte das instituições de ensino do país.
+                </p>
+
+                <p>
+                    De acordo com o levantamento, oito em cada dez escolas brasileiras discutem os impactos do uso de telas na saúde mental dos alunos. A pesquisa também aponta que 75% dos gestores escolares afirmaram ter conversado com pais, mães ou responsáveis sobre o uso de tecnologias no ambiente escolar. Entre professores e outros profissionais da educação, esse percentual chegou a 86%.
+                </p>
+
+                <div class="destaque">
+                    <strong>O que os dados mostram?</strong><br><br>
+                    A tecnologia está cada vez mais presente na educação, mas seu uso precisa ser acompanhado de orientação. A escola tem papel fundamental para ensinar os estudantes a utilizar recursos digitais de forma segura, crítica e responsável.
+                </div>
+
+                <p>
+                    Especialistas defendem que a tecnologia pode contribuir para o aprendizado quando utilizada de maneira planejada. Computadores, celulares, plataformas educacionais e ferramentas de inteligência artificial podem auxiliar pesquisas, atividades e projetos escolares. Ao mesmo tempo, é necessário discutir limites, excesso de tempo diante das telas, segurança na internet e qualidade das informações encontradas no ambiente digital.
+                </p>
+
+                <p>
+                    Para os estudantes, a educação digital não significa apenas aprender a utilizar aparelhos eletrônicos. Ela também envolve desenvolver senso crítico, reconhecer informações falsas, proteger dados pessoais e compreender as consequências das próprias atitudes na internet. Nesse cenário, o debate nas escolas se torna importante para preparar os jovens para uma sociedade cada vez mais conectada.
+                </p>
+
+            </div>
+
+            <div class="fonte">
+                <strong>Fonte da notícia:</strong><br>
+                Cetic.br — Pesquisa TIC Educação 2025.
+                <br><br>
+                <a href="https://cetic.br/pt/noticia/tic-educacao-2025-mostra-que-8-em-cada-10-escolas-brasileiras-debatem-impacto-do-uso-de-telas-na-saude-mental-dos-alunos/"
+                   target="_blank">
+                    Acessar a fonte original
+                </a>
+            </div>
+
+        </article>
+
+    </main>
+
+    <footer>
+        <p><strong>Colégio Estadual Frederico Guilherme Giese</strong></p>
+        <p>Disciplina: Educação Digital</p>
+        <p>Autora: Emily Maysa dos Santos</p>
+    </footer>
+
+</body>
+</html>
+```
